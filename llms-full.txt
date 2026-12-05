@@ -92,6 +92,8 @@ command line, Postman/Insomnia, Chrome DevTools.
 
 ### Additional projects (less detail published)
 - Graphic Design Services (USA): SEO-focused marketing front-end — https://graphicdesignservices.co/
+- Informing Science Institute (freelance, in progress): journals & conferences platform, React — https://informingscience.fyi/
+- Creatrend (freelance, in progress): South African UGC creator marketplace, React + Vite — https://www.creatrend.co.za/
 - UK Petroleum Analytics Platform: client analytics dashboard
 - BulkGen: AI bulk image generation platform
 - Toolhub: enterprise internal-tool access platform
