@@ -17,7 +17,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
-const SITE = 'https://gaurav-portfolio-g1ks.vercel.app';
+const SITE = 'https://gaurav.automationbuddy.net';
 
 const SCHEDULE_FILE = join(ROOT, '_drafts', 'schedule.json');
 const SITEMAP_FILE  = join(ROOT, 'sitemap.xml');

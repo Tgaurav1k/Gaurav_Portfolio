@@ -21,7 +21,7 @@ Backup copy at `C:\Users\tgaur\seo-audit-gaurav-portfolio\SEO-CONTEXT.md`.
 
 | Item | Value |
 |---|---|
-| Site | https://gaurav-portfolio-g1ks.vercel.app/ |
+| Site | https://gaurav.automationbuddy.net/ |
 | Owner | Gaurav Kumar (alt: "Gaurav Thakur") |
 | Owner location | Bilaspur, Himachal Pradesh, India (174001, IST/UTC+5:30) |
 | Owner employer | B3 Solution (full-stack developer) + freelance |
@@ -38,6 +38,12 @@ Backup copy at `C:\Users\tgaur\seo-audit-gaurav-portfolio\SEO-CONTEXT.md`.
 | Node script | `scripts/publish-scheduled.mjs` (Node 20+, ES modules) |
 
 ## 2. Critical structural constraint (read this first)
+
+> **Update 2026-12-05:** the site moved to its own domain,
+> **https://gaurav.automationbuddy.net**. All canonical, OG, JSON-LD, sitemap
+> and robots URLs point there now, and `gaurav-portfolio-g1ks.vercel.app`
+> 308-redirects to it (host rule in `vercel.json`). The text below describes
+> the situation before the move.
 
 **The site is on a `*.vercel.app` subdomain.** Google treats this as a
 subdomain of `vercel.app`, not the site's own domain. Consequences:
@@ -267,26 +273,26 @@ node scripts/publish-scheduled.mjs --force
 ## 10. Quick reference URLs
 
 ### Live pages
-- https://gaurav-portfolio-g1ks.vercel.app/
-- https://gaurav-portfolio-g1ks.vercel.app/about/
-- https://gaurav-portfolio-g1ks.vercel.app/services/
-- https://gaurav-portfolio-g1ks.vercel.app/work/amazon-analytics/
-- https://gaurav-portfolio-g1ks.vercel.app/work/finance-dashboards/
-- https://gaurav-portfolio-g1ks.vercel.app/work/neomail/
-- https://gaurav-portfolio-g1ks.vercel.app/blog/
-- https://gaurav-portfolio-g1ks.vercel.app/blog/puppeteer-amazon-scraper-blocked-fixes.html
-- https://gaurav-portfolio-g1ks.vercel.app/blog/amazon-analytics-puppeteer-postgres.html
-- https://gaurav-portfolio-g1ks.vercel.app/blog/finance-dashboards-playbook.html
-- https://gaurav-portfolio-g1ks.vercel.app/llms.txt
-- https://gaurav-portfolio-g1ks.vercel.app/llms-full.txt
-- https://gaurav-portfolio-g1ks.vercel.app/sitemap.xml
-- https://gaurav-portfolio-g1ks.vercel.app/robots.txt
+- https://gaurav.automationbuddy.net/
+- https://gaurav.automationbuddy.net/about/
+- https://gaurav.automationbuddy.net/services/
+- https://gaurav.automationbuddy.net/work/amazon-analytics/
+- https://gaurav.automationbuddy.net/work/finance-dashboards/
+- https://gaurav.automationbuddy.net/work/neomail/
+- https://gaurav.automationbuddy.net/blog/
+- https://gaurav.automationbuddy.net/blog/puppeteer-amazon-scraper-blocked-fixes.html
+- https://gaurav.automationbuddy.net/blog/amazon-analytics-puppeteer-postgres.html
+- https://gaurav.automationbuddy.net/blog/finance-dashboards-playbook.html
+- https://gaurav.automationbuddy.net/llms.txt
+- https://gaurav.automationbuddy.net/llms-full.txt
+- https://gaurav.automationbuddy.net/sitemap.xml
+- https://gaurav.automationbuddy.net/robots.txt
 
 ### Tools to check
 - Google Search Console: https://search.google.com/search-console/
-- PageSpeed Insights: https://pagespeed.web.dev/?url=https://gaurav-portfolio-g1ks.vercel.app/
-- Security headers: https://securityheaders.com/?q=https%3A%2F%2Fgaurav-portfolio-g1ks.vercel.app%2F
-- Rich Results Test: https://search.google.com/test/rich-results?url=https://gaurav-portfolio-g1ks.vercel.app/
+- PageSpeed Insights: https://pagespeed.web.dev/?url=https://gaurav.automationbuddy.net/
+- Security headers: https://securityheaders.com/?q=https%3A%2F%2Fgaurav.automationbuddy.net%2F
+- Rich Results Test: https://search.google.com/test/rich-results?url=https://gaurav.automationbuddy.net/
 - GitHub Actions: https://github.com/Tgaurav1k/Gaurav_Portfolio/actions
 
 ## 11. Onboarding instructions for the next AI session
@@ -332,7 +338,7 @@ without modification.
 
 #### Why my Puppeteer scraper kept getting blocked — 5 fixes that worked
 - **File:** `D:\Projects\website portfolio\PortfolioCloude\Main portfolio\blog\puppeteer-amazon-scraper-blocked-fixes.html`
-- **Live URL:** https://gaurav-portfolio-g1ks.vercel.app/blog/puppeteer-amazon-scraper-blocked-fixes.html
+- **Live URL:** https://gaurav.automationbuddy.net/blog/puppeteer-amazon-scraper-blocked-fixes.html
 - **Status:** Published 2026-05-28 (commit `2c3ae57`)
 - **Word count:** ~1,700
 - **Title (≤60 chars):** "Why My Puppeteer Scraper Got Blocked — 5 Fixes"
@@ -345,7 +351,7 @@ without modification.
 
 #### How I built an Amazon Ads analytics dashboard with Puppeteer Stealth + PostgreSQL (original)
 - **File:** `D:\Projects\website portfolio\PortfolioCloude\Main portfolio\blog\amazon-analytics-puppeteer-postgres.html`
-- **Live URL:** https://gaurav-portfolio-g1ks.vercel.app/blog/amazon-analytics-puppeteer-postgres.html
+- **Live URL:** https://gaurav.automationbuddy.net/blog/amazon-analytics-puppeteer-postgres.html
 - **Status:** Published (originally May 11, 2026 — pre-existing)
 - **Word count:** ~1,069
 - **Title (≤60 chars):** "Amazon Ads Dashboard with Puppeteer + Postgres" (shortened May 28)
@@ -354,7 +360,7 @@ without modification.
 
 #### I built 4 finance dashboards in 9 months — the React + Node playbook (original)
 - **File:** `D:\Projects\website portfolio\PortfolioCloude\Main portfolio\blog\finance-dashboards-playbook.html`
-- **Live URL:** https://gaurav-portfolio-g1ks.vercel.app/blog/finance-dashboards-playbook.html
+- **Live URL:** https://gaurav.automationbuddy.net/blog/finance-dashboards-playbook.html
 - **Status:** Published (originally May 11, 2026 — pre-existing)
 - **Word count:** ~1,208
 - **Title (≤60 chars):** "4 Finance Dashboards in 9 Months — React + Node Playbook" (shortened May 28)
@@ -369,7 +375,7 @@ Published by `scripts\publish-scheduled.mjs` via daily GitHub Actions cron.
 
 #### 2026-06-02 — The PostgreSQL window function that made rank history 50× faster
 - **Draft file:** `_drafts\postgres-window-functions-rank-history.html`
-- **Slated URL:** https://gaurav-portfolio-g1ks.vercel.app/blog/postgres-window-functions-rank-history.html
+- **Slated URL:** https://gaurav.automationbuddy.net/blog/postgres-window-functions-rank-history.html
 - **Word count:** ~900
 - **Title (≤60 chars):** "The Postgres Window Function That Sped Up Rank History 50×"
 - **Target primary keyword:** `postgres window function rank history`
@@ -381,7 +387,7 @@ Published by `scripts\publish-scheduled.mjs` via daily GitHub Actions cron.
 
 #### 2026-06-09 — The audit log that won finance teams' trust
 - **Draft file:** `_drafts\react-audit-log-finance-dashboard.html`
-- **Slated URL:** https://gaurav-portfolio-g1ks.vercel.app/blog/react-audit-log-finance-dashboard.html
+- **Slated URL:** https://gaurav.automationbuddy.net/blog/react-audit-log-finance-dashboard.html
 - **Word count:** ~1,100
 - **Title (≤60 chars):** "The Audit Log That Won Finance Teams' Trust"
 - **Target primary keyword:** `react audit log finance dashboard`
@@ -393,7 +399,7 @@ Published by `scripts\publish-scheduled.mjs` via daily GitHub Actions cron.
 
 #### 2026-06-16 — The JWT + HTTP-only cookie auth I reuse on every project
 - **Draft file:** `_drafts\jwt-http-only-cookie-auth-react-node.html`
-- **Slated URL:** https://gaurav-portfolio-g1ks.vercel.app/blog/jwt-http-only-cookie-auth-react-node.html
+- **Slated URL:** https://gaurav.automationbuddy.net/blog/jwt-http-only-cookie-auth-react-node.html
 - **Word count:** ~1,300
 - **Title (≤60 chars):** "The JWT + HTTP-Only Cookie Auth I Reuse Every Time"
 - **Target primary keyword:** `JWT HTTP-only cookie React Node`
@@ -405,7 +411,7 @@ Published by `scripts\publish-scheduled.mjs` via daily GitHub Actions cron.
 
 #### 2026-06-23 — MongoDB TTL indexes: auto-expire in one line, no cron
 - **Draft file:** `_drafts\mongodb-ttl-index-auto-expire.html`
-- **Slated URL:** https://gaurav-portfolio-g1ks.vercel.app/blog/mongodb-ttl-index-auto-expire.html
+- **Slated URL:** https://gaurav.automationbuddy.net/blog/mongodb-ttl-index-auto-expire.html
 - **Word count:** ~900
 - **Title (≤60 chars):** "MongoDB TTL Indexes: Auto-Expire with One Line"
 - **Target primary keyword:** `MongoDB TTL index auto expire`
@@ -417,7 +423,7 @@ Published by `scripts\publish-scheduled.mjs` via daily GitHub Actions cron.
 
 #### 2026-06-30 — My 12-step onboarding doc for every freelance project
 - **Draft file:** `_drafts\freelance-dashboard-onboarding-checklist.html`
-- **Slated URL:** https://gaurav-portfolio-g1ks.vercel.app/blog/freelance-dashboard-onboarding-checklist.html
+- **Slated URL:** https://gaurav.automationbuddy.net/blog/freelance-dashboard-onboarding-checklist.html
 - **Word count:** ~1,200
 - **Title (≤60 chars):** "My 12-Step Onboarding Doc for Every Freelance Project"
 - **Target primary keyword:** `freelance dashboard developer onboarding`

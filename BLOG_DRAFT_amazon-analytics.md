@@ -134,4 +134,4 @@ Nothing exotic. The leverage came from the schema + the scheduler, not the stack
 
 ---
 
-*I'm Gaurav Kumar — full-stack developer building React + Node products for finance and e-commerce teams in India. More projects + a long writeup of the finance dashboards I built (which are arguably more interesting than this one) at [gaurav-portfolio-g1ks.vercel.app](https://gaurav-portfolio-g1ks.vercel.app/).*
+*I'm Gaurav Kumar — full-stack developer building React + Node products for finance and e-commerce teams in India. More projects + a long writeup of the finance dashboards I built (which are arguably more interesting than this one) at [gaurav.automationbuddy.net](https://gaurav.automationbuddy.net/).*

@@ -7,7 +7,7 @@
 - **Location:** Bilaspur, Himachal Pradesh, India (postal code 174001)
 - **Time zone:** IST / UTC+5:30
 - **Languages:** English (professional), Hindi (native)
-- **Site:** https://gaurav-portfolio-g1ks.vercel.app/
+- **Site:** https://gaurav.automationbuddy.net/
 
 ## Professional summary
 Full-stack developer with 1.5+ years of professional experience building production
@@ -68,8 +68,8 @@ command line, Postman/Insomnia, Chrome DevTools.
 - **Scale:** 18 ASINs, 3,500+ tracked keywords, weekly scraping cadence
 - **Impact:** Replaced 3–4 hours of manual VLOOKUPs every Monday with 5
   minutes of dashboard review
-- **Page:** https://gaurav-portfolio-g1ks.vercel.app/work/amazon-analytics/
-- **Writeup:** https://gaurav-portfolio-g1ks.vercel.app/blog/amazon-analytics-puppeteer-postgres.html
+- **Page:** https://gaurav.automationbuddy.net/work/amazon-analytics/
+- **Writeup:** https://gaurav.automationbuddy.net/blog/amazon-analytics-puppeteer-postgres.html
 
 ### Finance dashboards (four projects)
 - **Type:** B3 Solution client work
@@ -79,8 +79,8 @@ command line, Postman/Insomnia, Chrome DevTools.
   server-side aggregation with browser filtering, CSV export, audit log
 - **Impact:** 70% reduction in weekly reporting time, 60%+ workflow
   automation across the team
-- **Page:** https://gaurav-portfolio-g1ks.vercel.app/work/finance-dashboards/
-- **Writeup:** https://gaurav-portfolio-g1ks.vercel.app/blog/finance-dashboards-playbook.html
+- **Page:** https://gaurav.automationbuddy.net/work/finance-dashboards/
+- **Writeup:** https://gaurav.automationbuddy.net/blog/finance-dashboards-playbook.html
 
 ### NeoMail — Email client
 - **Type:** Personal project
@@ -88,7 +88,7 @@ command line, Postman/Insomnia, Chrome DevTools.
 - **Notable features:** JWT HTTP-only cookie auth (not localStorage), MongoDB
   TTL index for auto-expiry, Redux Toolkit for state management
 - **Demo:** https://neomail-frontend.vercel.app
-- **Case study:** https://gaurav-portfolio-g1ks.vercel.app/work/neomail/
+- **Case study:** https://gaurav.automationbuddy.net/work/neomail/
 
 ### Additional projects (less detail published)
 - Graphic Design Services (USA): SEO-focused marketing front-end — https://graphicdesignservices.co/

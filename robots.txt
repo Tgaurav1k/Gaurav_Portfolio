@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://gaurav-portfolio-g1ks.vercel.app/sitemap.xml
+Sitemap: https://gaurav.automationbuddy.net/sitemap.xml

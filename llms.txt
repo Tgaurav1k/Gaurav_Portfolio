@@ -10,19 +10,19 @@ Stats: 1.5+ years building production web apps · 10+ projects shipped ·
 dashboards · 60%+ workflow automation across client projects.
 
 ## Primary pages
-- [Homepage](https://gaurav-portfolio-g1ks.vercel.app/): portfolio overview, hero, selected work, services, contact
-- [Services](https://gaurav-portfolio-g1ks.vercel.app/services/): freelance engagement, pricing, scope
-- [About](https://gaurav-portfolio-g1ks.vercel.app/about/): background, working style, current role
-- [Engineering Blog](https://gaurav-portfolio-g1ks.vercel.app/blog/): long-form technical writeups
+- [Homepage](https://gaurav.automationbuddy.net/): portfolio overview, hero, selected work, services, contact
+- [Services](https://gaurav.automationbuddy.net/services/): freelance engagement, pricing, scope
+- [About](https://gaurav.automationbuddy.net/about/): background, working style, current role
+- [Engineering Blog](https://gaurav.automationbuddy.net/blog/): long-form technical writeups
 
 ## Case studies
-- [Amazon India Analytics Dashboard](https://gaurav-portfolio-g1ks.vercel.app/work/amazon-analytics/): seven-page Amazon advertising analytics platform tracking ACOS, ROAS, CPC and ad spend across 18 ASINs and 3,500+ keywords. Puppeteer Stealth auto-fetches weekly. Built on Node.js + PostgreSQL.
-- [Finance dashboards (4 projects)](https://gaurav-portfolio-g1ks.vercel.app/work/finance-dashboards/): React + Node + PostgreSQL dashboards across P&L, AR aging, reconciliation, and expense automation. Cut weekly reporting time by 70%.
-- [NeoMail — Email client](https://gaurav-portfolio-g1ks.vercel.app/work/neomail/): full-stack MERN email client with JWT HTTP-only cookie auth, MongoDB TTL auto-expiry, Redux Toolkit state. Live demo on Vercel.
+- [Amazon India Analytics Dashboard](https://gaurav.automationbuddy.net/work/amazon-analytics/): seven-page Amazon advertising analytics platform tracking ACOS, ROAS, CPC and ad spend across 18 ASINs and 3,500+ keywords. Puppeteer Stealth auto-fetches weekly. Built on Node.js + PostgreSQL.
+- [Finance dashboards (4 projects)](https://gaurav.automationbuddy.net/work/finance-dashboards/): React + Node + PostgreSQL dashboards across P&L, AR aging, reconciliation, and expense automation. Cut weekly reporting time by 70%.
+- [NeoMail — Email client](https://gaurav.automationbuddy.net/work/neomail/): full-stack MERN email client with JWT HTTP-only cookie auth, MongoDB TTL auto-expiry, Redux Toolkit state. Live demo on Vercel.
 
 ## Selected engineering writeups
-- [Amazon Ads dashboard with Puppeteer + Postgres](https://gaurav-portfolio-g1ks.vercel.app/blog/amazon-analytics-puppeteer-postgres.html): the architecture and schema decisions that cut weekly Amazon advertising reporting from 4 hours to 5 minutes
-- [4 finance dashboards in 9 months — React + Node playbook](https://gaurav-portfolio-g1ks.vercel.app/blog/finance-dashboards-playbook.html): five patterns that repeat across every finance dashboard — denormalised reporting views, freshness badge, server aggregation, CSV export, audit log
+- [Amazon Ads dashboard with Puppeteer + Postgres](https://gaurav.automationbuddy.net/blog/amazon-analytics-puppeteer-postgres.html): the architecture and schema decisions that cut weekly Amazon advertising reporting from 4 hours to 5 minutes
+- [4 finance dashboards in 9 months — React + Node playbook](https://gaurav.automationbuddy.net/blog/finance-dashboards-playbook.html): five patterns that repeat across every finance dashboard — denormalised reporting views, freshness badge, server aggregation, CSV export, audit log
 
 ## Technologies
 React · Next.js · TypeScript · JavaScript · Node.js · Express · MongoDB ·

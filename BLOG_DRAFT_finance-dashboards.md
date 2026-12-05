@@ -183,4 +183,4 @@ These aren't from one tool. They're from applying the same five patterns above, 
 
 ---
 
-*I'm Gaurav Kumar — full-stack developer building React + Node products for finance and e-commerce teams in India. The Amazon analytics writeup (which uses a completely different but equally fun architecture) and four more projects live at [gaurav-portfolio-g1ks.vercel.app](https://gaurav-portfolio-g1ks.vercel.app/).*
+*I'm Gaurav Kumar — full-stack developer building React + Node products for finance and e-commerce teams in India. The Amazon analytics writeup (which uses a completely different but equally fun architecture) and four more projects live at [gaurav.automationbuddy.net](https://gaurav.automationbuddy.net/).*
