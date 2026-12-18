@@ -4,9 +4,9 @@
   "trailingSlash": false,
   "redirects": [
     {
-      "source": "/:path*",
+      "source": "/(.*)",
       "has": [{ "type": "host", "value": "gaurav-portfolio-g1ks.vercel.app" }],
-      "destination": "https://gaurav.automationbuddy.net/:path*",
+      "destination": "https://gaurav.automationbuddy.net/$1",
       "permanent": true
     }
   ],
