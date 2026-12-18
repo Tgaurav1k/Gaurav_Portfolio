@@ -40,7 +40,8 @@ Redis · Docker · GraphQL · Git · Figma · Python · Turborepo · Vite · Ver
 - LinkedIn: https://www.linkedin.com/in/gaurav-kumar-6bb732230/
 - GitHub: https://github.com/tgaurav1k
 - Location: Bilaspur, Himachal Pradesh, India (IST, UTC+5:30)
-- Current role: full-stack developer at B3 Solution + freelance projects
+- Current role: AI developer at SatyaHQ + freelance projects
+- Previous role: full-stack developer at B3 Solution
 
 ## Common questions
 

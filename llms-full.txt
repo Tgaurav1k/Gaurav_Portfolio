@@ -2,8 +2,9 @@
 
 ## Identity
 - **Full name:** Gaurav Kumar (also known as Gaurav Thakur)
-- **Role:** Full-stack developer
-- **Current organization:** B3 Solution
+- **Role:** AI developer, full-stack developer
+- **Current organization:** SatyaHQ (AI Developer)
+- **Previous organization:** B3 Solution (full-stack developer, 2024–2026)
 - **Location:** Bilaspur, Himachal Pradesh, India (postal code 174001)
 - **Time zone:** IST / UTC+5:30
 - **Languages:** English (professional), Hindi (native)
