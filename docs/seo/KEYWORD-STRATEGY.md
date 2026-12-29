@@ -38,7 +38,7 @@ So the playbook is: **one focused keyword per page, with 10–20 supporting term
 **Supporting terms to add to homepage opening paragraph:**
 - Gaurav Kumar developer Bilaspur
 - Gaurav Kumar React Node
-- Gaurav Kumar B3 Solution
+- Gaurav Kumar SatyaHQ
 - Gaurav Kumar portfolio
 - Gaurav Thakur developer (alternate name — already in `alternateName`)
 

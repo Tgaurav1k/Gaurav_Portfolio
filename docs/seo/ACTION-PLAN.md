@@ -159,7 +159,7 @@ Optionally add `<meta property="og:locale:alternate" content="en_GB">` and `en_U
 
 ### M5 — Add testimonials / social proof
 
-**What:** Collect 3–5 short written testimonials from B3 Solution colleagues, past clients, or anyone you've shipped for. With permission, name them. Add to homepage and `/services/`.
+**What:** Collect 3–5 short written testimonials from colleagues, past clients, or anyone you've shipped for. With permission, name them. Add to homepage and `/services/`.
 **Why:** Direct E-E-A-T trust signal. Google's quality raters explicitly look for third-party validation. Recruiters / hiring managers convert higher with social proof.
 **How:** Reach out to 5 people, request a 2–3 sentence quote, get permission to use name + company + LinkedIn link. Add as `<blockquote>` with `Review` schema nested under your `ProfessionalService`.
 **How we'll know it worked:** Visible on site; potential `Review` rich result; higher conversion rate on contact form.

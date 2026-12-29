@@ -24,7 +24,7 @@ Backup copy at `C:\Users\tgaur\seo-audit-gaurav-portfolio\SEO-CONTEXT.md`.
 | Site | https://gaurav.automationbuddy.net/ |
 | Owner | Gaurav Kumar (alt: "Gaurav Thakur") |
 | Owner location | Bilaspur, Himachal Pradesh, India (174001, IST/UTC+5:30) |
-| Owner employer | B3 Solution (full-stack developer) + freelance |
+| Owner employer | SatyaHQ (AI developer) + freelance |
 | Owner email | Gauravthakur1k@gmail.com |
 | Owner LinkedIn | https://www.linkedin.com/in/gaurav-kumar-6bb732230/ |
 | Owner GitHub | https://github.com/tgaurav1k |

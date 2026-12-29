@@ -41,7 +41,6 @@ Redis · Docker · GraphQL · Git · Figma · Python · Turborepo · Vite · Ver
 - GitHub: https://github.com/tgaurav1k
 - Location: Bilaspur, Himachal Pradesh, India (IST, UTC+5:30)
 - Current role: AI developer at SatyaHQ + freelance projects
-- Previous role: full-stack developer at B3 Solution
 
 ## Common questions
 
